@@ -6,6 +6,24 @@
     "tags": ["Front-end"]
   },
   {
+    "name": "Next.js",
+    "description": "A React framework for web applications.",
+    "image": "/images/skills/nextjs.svg",
+    "tags": ["Front-end", "Back-end"]
+  },
+  {
+    "name": "TypeScript",
+    "description": "A typed language that builds on JavaScript.",
+    "image": "/images/skills/typescript.svg",
+    "tags": ["Front-end", "Back-end"]
+  },
+  {
+    "name": "Android",
+    "description": "Native Android app development.",
+    "image": "/images/skills/android.webp",
+    "tags": ["Mobile"]
+  },
+  {
     "name": "SASS",
     "description": "",
     "image": "/images/skills/sass.webp",

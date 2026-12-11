@@ -6,9 +6,18 @@ import "slick-carousel/slick/slick-theme.css";
 import "../styles/components/_project-details.scss";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faGlobe } from "@fortawesome/free-solid-svg-icons";
+import { faGithub } from "@fortawesome/free-brands-svg-icons";
 
 const ProjectDetails = ({ project }) => {
   const { t } = useTranslation("projectCard");
+  const links = [
+    { href: project.demo, label: t("demoLink"), icon: faGlobe },
+    {
+      href: project.link,
+      label: project.demo ? t("sourceLink") : "Open site",
+      icon: project.demo ? faGithub : faGlobe,
+    },
+  ].filter(({ href }) => href);
 
   // Slider configuration
   const settings = {
@@ -26,18 +35,20 @@ const ProjectDetails = ({ project }) => {
       <h2 className="project-details__title">
         {t(`items.${project.id}.title`, project.title)}
       </h2>
-      {/* Link to the project */}
-      {(project.demo || project.link) && (
-        <div className="project-details__link">
-          <FontAwesomeIcon icon={faGlobe} className="project-details__icon" />
-          <a
-            href={project.demo || project.link}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="project-details__button"
-          >
-            {project.demo ? t("demoLink") : "Open site"}
-          </a>
+      {links.length > 0 && (
+        <div className="project-details__links">
+          {links.map(({ href, label, icon }) => (
+            <a
+              key={href}
+              href={href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="project-details__link"
+            >
+              <FontAwesomeIcon icon={icon} />
+              {label}
+            </a>
+          ))}
         </div>
       )}
       {/* Tags display */}

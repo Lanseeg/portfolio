@@ -1,5 +1,6 @@
 {
   "demoLink": "Try the demo",
+  "sourceLink": "Source code on GitHub",
   "items": {
     "corolla-launcher": {
       "description": "Corolla Launcher is a dashboard for the Ainavi Android head unit in a Toyota Corolla Hybrid. It uses CAN bus data exposed by the Ainavi service to display engine speed, estimated range and energy flow, depending on the vehicle and firmware. An optional floating button lets you return to the launcher from other apps, including Android Auto through ZLINK when overlays are allowed. The web demo simulates speed, outside temperature, driving modes and the low-fuel warning.",
