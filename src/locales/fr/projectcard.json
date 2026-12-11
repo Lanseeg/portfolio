@@ -2,7 +2,15 @@
   "demoLink": "Essayer la démo",
   "items": {
     "corolla-launcher": {
-      "description": "Corolla Launcher est un tableau de bord conçu pour l’écran Android Ainavi d’une Toyota Corolla hybride. La démo web permet de régler la vitesse et la température extérieure, de visualiser les flux d’énergie en modes électrique, thermique et régénératif, et de déclencher l’alerte de carburant."
+      "description": "Corolla Launcher est un tableau de bord pour l’écran Android Ainavi d’une Toyota Corolla hybride. Il exploite les données du bus CAN accessibles via le service Ainavi pour afficher notamment le régime moteur, l’autonomie et les flux d’énergie, selon le véhicule et le firmware. Un bouton flottant facultatif permet de revenir au launcher depuis d’autres applications, par exemple Android Auto via ZLINK, si la superposition est autorisée. La démo web simule la vitesse, la température extérieure, les modes de conduite et l’alerte de carburant.",
+      "images": [
+        "Mode électrique à 42 km/h et 12 °C, avec horloge numérique",
+        "Mode thermique à 96 km/h et 27 °C, avec soleil et widget montagne",
+        "Régénération à 34 km/h et −4 °C, avec neige et jauges du véhicule",
+        "Mode thermique à 130 km/h et 18 °C, avec effet galaxie et widget Bretagne",
+        "Mode électrique à 27 km/h et 32 °C, avec décor de plage et widget mer",
+        "Régénération à 58 km/h et 8 °C, sous la pluie, avec alerte de carburant"
+      ]
     },
     "1": {
       "description": "Ce projet consiste à développer le front-end du site portfolio d'une architecte d'intérieur pour l'agence ArchiWebos. Le site présente les travaux de l'architecte et inclut une interface d'administration pour gérer les médias via une modale d'upload. Les fonctionnalités clés incluent l'affichage dynamique avec chargement des contenus via API et mise à jour du DOM sans rechargement, la gestion des médias avec gestion des erreurs et prévisualisation des images, une page de connexion sécurisée pour l'administration et la suppression et l'ajout de projets en temps réel. Les technologies utilisées sont HTML, CSS, JavaScript pour le front-end et une API REST avec Node.js pour le back-end."

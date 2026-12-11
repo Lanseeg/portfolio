@@ -13,11 +13,12 @@ const ProjectDetails = ({ project }) => {
   // Slider configuration
   const settings = {
     dots: true,
-    infinite: true,
+    infinite: (project.images?.length ?? 0) > 1,
     speed: 500,
     slidesToShow: 1,
     slidesToScroll: 1,
     arrows: true,
+    swipe: true,
   };
 
   return (
@@ -55,7 +56,10 @@ const ProjectDetails = ({ project }) => {
               <div key={index} className="project-details__image-container">
                 <img
                   src={image}
-                  alt={`Project ${project.id} Image ${index + 1}`}
+                  alt={t(
+                    `items.${project.id}.images.${index}`,
+                    `Project ${project.id} Image ${index + 1}`
+                  )}
                   className="project-details__image"
                 />
               </div>

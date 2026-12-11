@@ -3,7 +3,14 @@
     "id": "corolla-launcher",
     "title": "Corolla Launcher",
     "tags": ["Front-end", "Android"],
-    "images": ["/images/projects/corolla-launcher.webp"],
+    "images": [
+      "/images/projects/corolla-launcher.webp",
+      "/images/projects/corolla-launcher-sunny.webp",
+      "/images/projects/corolla-launcher-snow.webp",
+      "/images/projects/corolla-launcher-galaxy.webp",
+      "/images/projects/corolla-launcher-beach.webp",
+      "/images/projects/corolla-launcher-fuel.webp"
+    ],
     "demo": "/corolla-launcher-demo.html"
   },
   {

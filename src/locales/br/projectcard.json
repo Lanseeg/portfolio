@@ -2,7 +2,15 @@
   "demoLink": "Amprouiñ an demo",
   "items": {
     "corolla-launcher": {
-      "description": "Corolla Launcher zo un daolenn-vourzh evit skramm Android Ainavi un Toyota Corolla hiron. Gant an demo war ar web e c’hallit cheñch an tizh hag an temperadur diavaez, gwelet red an energiezh hervez ar mod bleniañ ha lakaat ar c’hemenn diwall diwar-benn an trelosk da zont war wel."
+      "description": "Corolla Launcher zo un daolenn-vourzh evit skramm Android Ainavi ur Toyota Corolla hiron. Implijout a ra roadennoù ar bus CAN a vez roet gant servij Ainavi evit diskouez tizh ar c’heflusker, ar pellder a chom ha red an energiezh, hervez ar wetur hag ar meziant Ainavi. Gant un afell war-neuñv e c’hallit distreiñ d’al lañser adalek arloadoù all, evel Android Auto dre ZLINK, ma vez aotreet an dreuzskrammañ. Gant an demo web e c’hallit amprouiñ an tizh, an temperadur diavaez, ar modoù bleniañ hag ar c’hemenn trelosk.",
+      "images": [
+        "Mod tredan da 42 km/h ha 12 °C, gant an horolaj niverel",
+        "Mod termek da 96 km/h ha 27 °C, gant heol ha widget ar menezioù",
+        "Adkargañ da 34 km/h ha −4 °C, gant erc’h ha muzulierioù ar wetur",
+        "Mod termek da 130 km/h ha 18 °C, gant efed ar c’halaksienn ha widget Breizh",
+        "Mod tredan da 27 km/h ha 32 °C, gant un aod ha widget ar mor",
+        "Adkargañ da 58 km/h ha 8 °C, dindan ar glav gant ur c’hemenn trelosk"
+      ]
     },
     "1": {
       "description": "Ar raktres-mañ en deus da bal diorren framm-davarn ur webv lec'hienn portfolio evit ur sevenourez diabarzh evit an ti ArchiWebos. Ar savlec'h a ziskouez labourioù ar sevenourez hag a zo gant un etrefas mererezh evit merañ ar mediaoù dre ur vodal enporzhiañ. Perzhioù pennañ a zo diskouezadenn dre vresk gant kargadur danvez dre API ha hizivadenn an DOM hep adkargañ, merañ ar mediaoù gant mererezh fazioù ha rakgwel ar skeudennoù, ur bajenn kennaskañ mererezh sur, hag ouzhpennañ ha dilemel raktresoù en amzer gwir. Teknologiezhioù implijet a zo HTML, CSS, JavaScript evit ar framm-davarn ha REST API gant Node.js evit ar framm-drek."
