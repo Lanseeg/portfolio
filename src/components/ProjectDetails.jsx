@@ -26,16 +26,16 @@ const ProjectDetails = ({ project }) => {
         {t(`items.${project.id}.title`, project.title)}
       </h2>
       {/* Link to the project */}
-      {project.link && (
+      {(project.demo || project.link) && (
         <div className="project-details__link">
           <FontAwesomeIcon icon={faGlobe} className="project-details__icon" />
           <a
-            href={project.link}
+            href={project.demo || project.link}
             target="_blank"
             rel="noopener noreferrer"
             className="project-details__button"
           >
-            Open site
+            {project.demo ? t("demoLink") : "Open site"}
           </a>
         </div>
       )}
@@ -78,6 +78,7 @@ ProjectDetails.propTypes = {
     description: PropTypes.string,
     images: PropTypes.arrayOf(PropTypes.string),
     link: PropTypes.string,
+    demo: PropTypes.string,
     onClose: PropTypes.func,
   }).isRequired,
 };

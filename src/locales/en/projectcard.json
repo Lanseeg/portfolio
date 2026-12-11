@@ -1,5 +1,9 @@
 {
+  "demoLink": "Try the demo",
   "items": {
+    "corolla-launcher": {
+      "description": "Corolla Launcher is a dashboard designed for the Ainavi Android head unit in a Toyota Corolla Hybrid. The web demo lets you adjust speed and outside temperature, see energy flow in electric, engine and regenerative modes, and trigger the low-fuel warning."
+    },
     "1": {
       "description": "This project involves developing the front-end of an interior architect's portfolio website for the ArchiWebos agency. The site showcases the architect's work and includes an admin interface for managing media through an upload modal. Key features include dynamic display with API-loaded content and DOM updates without reloading, media management with error handling and image previews, a secure admin login page, and real-time project addition and deletion. The technologies used are HTML, CSS, JavaScript for the front-end, and a REST API with Node.js for back-end communication."
     },

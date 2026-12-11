@@ -1,5 +1,12 @@
 [
   {
+    "id": "corolla-launcher",
+    "title": "Corolla Launcher",
+    "tags": ["Front-end", "Android"],
+    "images": ["/images/projects/corolla-launcher.webp"],
+    "demo": "/corolla-launcher-demo.html"
+  },
+  {
     "id": "1",
     "title": "Sophie Bluel - Portfolio",
     "tags": ["Front-end"],
