@@ -3,6 +3,8 @@ import { motion, useReducedMotion } from "framer-motion";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
   faServer,
+  faMicrochip,
+  faGlobe,
   faPlane,
   faDiagramProject,
   faCode,
@@ -17,6 +19,8 @@ const themes = [
   { icon: faDiagramProject, label: "procurement" },
   { icon: faPlane, label: "aerospace" },
   { icon: faServer, label: "development" },
+  { icon: faMicrochip, label: "electronics" },
+  { icon: faGlobe, label: "internationalTrade" },
 ];
 
 const reveal = {
@@ -41,22 +45,29 @@ const About = () => {
 
   return (
     <div className="about">
-      <motion.section
-        className="about__hero"
-        variants={reveal}
-        initial={reduceMotion ? false : "hidden"}
-        animate="visible"
-      >
-        <div className="about__portrait">
+      <section className="about__hero">
+        <motion.div
+          className="about__portrait"
+          initial={reduceMotion ? false : { opacity: 0, x: -48 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: reduceMotion ? 0 : 0.65, ease: "easeOut" }}
+        >
           <img
-            src="/images/about/pg.png"
+            src="/images/about/pg.webp"
             alt=""
             className="about__photo"
           />
           <p className="about__caption">{t("photoCaption")}</p>
-        </div>
+        </motion.div>
         <div className="about__intro">
-          <h1 className="about__title">{t("title")}</h1>
+          <motion.h1
+            className="about__title"
+            initial={reduceMotion ? false : { opacity: 0, x: 48 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: reduceMotion ? 0 : 0.65, delay: reduceMotion ? 0 : 0.12, ease: "easeOut" }}
+          >
+            {t("title")}
+          </motion.h1>
           <p>{t("presentation")}</p>
           <p>{t("digital")}</p>
           <ul className="about__themes">
@@ -74,7 +85,7 @@ const About = () => {
             ))}
           </ul>
         </div>
-      </motion.section>
+      </section>
 
       <motion.section className="about__panel" {...onScroll}>
         <h2>
