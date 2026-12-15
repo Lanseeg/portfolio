@@ -105,6 +105,10 @@
       margin: 0 0 12px;
       font-size: clamp(1.35rem, 3vw, 1.8rem);
 
+      > span {
+        display: inline-flex;
+      }
+
       svg {
         color: #e6a542;
       }
@@ -147,8 +151,50 @@
     }
   }
 
-  &__contact .about__button {
-    margin-top: 16px;
+  &__contact {
+    background: linear-gradient(rgba(25, 20, 25, 0.62), rgba(25, 20, 25, 0.62)),
+      linear-gradient(110deg, #9e4f16, #cc8d28 35%, #ef0da4 75%, #be0878);
+    background-size: 100% 100%, 220% 100%;
+    background-position: center, left center;
+    transition: background-position 0.6s ease;
+
+    &:hover,
+    &:focus-within {
+      background-position: center, 35% center;
+    }
+
+    h2 svg {
+      color: inherit;
+    }
+  }
+
+  &__contact-trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 4px 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 12px;
+    }
+
+    &:focus-visible {
+      outline: none;
+
+      &::after {
+        outline: 2px solid currentColor;
+        outline-offset: 3px;
+      }
+    }
   }
 }
 
@@ -164,7 +210,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .about__button {
+  .about__button,
+  .about__contact {
     transition: none;
   }
 }
