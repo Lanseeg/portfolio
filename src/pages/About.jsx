@@ -1,40 +1,125 @@
-import { useTranslation } from 'react-i18next';
+import { useTranslation } from "react-i18next";
+import { motion, useReducedMotion } from "framer-motion";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faServer,
+  faPlane,
+  faDiagramProject,
+  faCode,
+  faEnvelope,
+} from "@fortawesome/free-solid-svg-icons";
+import Modal from "../components/Modal";
+import ContactForm from "../components/ContactForm";
+import useModal from "../hooks/useModal";
 import "../styles/pages/_about.scss";
 
+const themes = [
+  { icon: faDiagramProject, label: "procurement" },
+  { icon: faPlane, label: "aerospace" },
+  { icon: faServer, label: "development" },
+];
+
+const reveal = {
+  hidden: { opacity: 0, y: 24 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.55, ease: "easeOut" },
+  },
+};
+
 const About = () => {
-  const { t } = useTranslation('about'); // Namespace 'about'
+  const { t } = useTranslation("about");
+  const reduceMotion = useReducedMotion();
+  const { isModalOpen, openModal, closeModal } = useModal();
+  const onScroll = {
+    variants: reveal,
+    initial: reduceMotion ? false : "hidden",
+    whileInView: "visible",
+    viewport: { once: true, amount: 0.15 },
+  };
 
   return (
     <div className="about">
-      {/* Conteneur principal */}
-      <div className="about__container">
-        {/* Div 1 : Photo à gauche */}
-        <div className="about__photo-section">
+      <motion.section
+        className="about__hero"
+        variants={reveal}
+        initial={reduceMotion ? false : "hidden"}
+        animate="visible"
+      >
+        <div className="about__portrait">
           <img
             src="/images/about/pg.png"
-            alt={t('photoCaption')}
+            alt=""
             className="about__photo"
           />
-          <h3 className="about__title">{t('title')}</h3>
-          <p className="about__caption">{t('photoCaption')}</p>
+          <p className="about__caption">{t("photoCaption")}</p>
         </div>
-
-        {/* Div 2 : Présentation à droite */}
-        <div className="about__presentation-section">
-          <p className="about__presentation">{t('presentation')}</p>
+        <div className="about__intro">
+          <h1 className="about__title">{t("title")}</h1>
+          <p>{t("presentation")}</p>
+          <p>{t("digital")}</p>
+          <ul className="about__themes">
+            {themes.map(({ icon, label }, index) => (
+              <motion.li
+                key={label}
+                className="about__theme"
+                initial={reduceMotion ? false : { opacity: 0, y: 12 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.4, delay: reduceMotion ? 0 : 0.2 + index * 0.12 }}
+              >
+                <FontAwesomeIcon icon={icon} aria-hidden="true" />
+                <span>{t(label)}</span>
+              </motion.li>
+            ))}
+          </ul>
         </div>
-      </div>
+      </motion.section>
 
-      {/* Lien pour télécharger le CV */}
-      <div className="about__cv">
-        <a
-          href="/images/about/cv.pdf"
-          download
-          className="about__cv-link"
-        >
-          {t('downloadCV')}
-        </a>
-      </div>
+      <motion.section className="about__panel" {...onScroll}>
+        <h2>
+          <FontAwesomeIcon icon={faCode} aria-hidden="true" />
+          {t("siteTitle")}
+        </h2>
+        <p>{t("siteDescription")}</p>
+      </motion.section>
+
+      <motion.section className="about__panel" {...onScroll}>
+        <h2>{t("cvTitle")}</h2>
+        <div className="about__cv">
+          <a
+            href="/images/about/CV-Pierre-Gourves-FR.pdf"
+            download
+            hrefLang="fr"
+            className="about__button"
+          >
+            {t("downloadCV")} (FR)
+          </a>
+          <a
+            href="/images/about/CV-Pierre-Gourves-EN.pdf"
+            download
+            hrefLang="en"
+            className="about__button"
+          >
+            {t("downloadCV")} (EN)
+          </a>
+        </div>
+      </motion.section>
+
+      <motion.section className="about__panel about__contact" {...onScroll}>
+        <h2>
+          <FontAwesomeIcon icon={faEnvelope} aria-hidden="true" />
+          {t("contactTitle")}
+        </h2>
+        <p>{t("contactDescription")}</p>
+        <button type="button" className="about__button" onClick={openModal} aria-haspopup="dialog">
+          {t("contactButton")}
+        </button>
+      </motion.section>
+
+      <Modal isOpen={isModalOpen} onClose={closeModal}>
+        <ContactForm />
+      </Modal>
     </div>
   );
 };

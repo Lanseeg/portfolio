@@ -1,6 +1,16 @@
 {
-  "title": "About Me",
-  "photoCaption": "Pierre Gourves, Web Developer",
-  "presentation": "I am a passionate web developer with a focus on creating impactful, dynamic, respnonsive and user-friendly web applications. With a strong industrial experience, I am committed to staying up-to-date with the latest web development trends and technologies to offer my customers the best solutions.",
-  "downloadCV": "Download my CV"
+  "title": "About me",
+  "photoCaption": "Pierre Gourves, buyer",
+  "presentation": "I am a procurement professional with over nine years of experience in industrial purchasing, particularly in aerospace and electronics. I manage sourcing, negotiations and supplier relationships to secure supply and improve performance.",
+  "digital": "My web development training also helps me build analytical tools and automate reporting. I enjoy combining procurement expertise with practical digital solutions.",
+  "procurement": "Procurement",
+  "aerospace": "Aerospace",
+  "development": "Web development",
+  "siteTitle": "About peran.dev",
+  "siteDescription": "This site presents my career, procurement skills and digital projects. You can explore examples of my work and download my CV.",
+  "cvTitle": "My CV",
+  "downloadCV": "Download my CV",
+  "contactTitle": "Get in touch",
+  "contactDescription": "Have a project, an opportunity or a question about procurement and digital tools? Send me a message.",
+  "contactButton": "Open the contact form"
 }

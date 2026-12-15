@@ -1,6 +1,16 @@
 {
   "title": "À propos de moi",
-  "photoCaption": "Pierre Gourves, Développeur Web",
-  "presentation": "Je suis un développeur web passionné, axé sur la création d'applications web percutantes, conviviales, dynamiques et accessibles. Avec une experience solide dans l'industrie en tant qu'Acheteur, je sais proposer à mes clients des solutions adaptées à leur organisation.",
-  "downloadCV": "Télécharger mon CV"
+  "photoCaption": "Pierre Gourves, acheteur",
+  "presentation": "Formé aux achats, je possède plus de neuf ans d’expérience dans les achats industriels, notamment en aéronautique et en électronique. Je pilote le sourcing, les négociations et la relation fournisseurs pour sécuriser les approvisionnements et améliorer la performance.",
+  "digital": "Ma formation en développement web me permet aussi de créer des outils d’analyse et d’automatiser le reporting. J’aime associer expertise achats et solutions numériques concrètes.",
+  "procurement": "Achats",
+  "aerospace": "Aéronautique",
+  "development": "Développement web",
+  "siteTitle": "À propos de peran.dev",
+  "siteDescription": "Ce site présente mon parcours, mes compétences achats et mes projets numériques. Il rassemble des exemples de réalisations et permet de télécharger mon CV.",
+  "cvTitle": "Mon CV",
+  "downloadCV": "Télécharger mon CV",
+  "contactTitle": "Me contacter",
+  "contactDescription": "Un projet, une opportunité ou une question sur les achats et le numérique ? Envoyez-moi un message.",
+  "contactButton": "Ouvrir le formulaire de contact"
 }

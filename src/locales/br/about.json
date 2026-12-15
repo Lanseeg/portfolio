@@ -1,6 +1,16 @@
 {
-  "title": "Diwar-benn",
-  "photoCaption": "Pierre Gourves, Diorroer Lojeis",
-  "presentation": "Diorroer lojeis entanet on, hag a labour evit krouiñ arloadoù web dic'hortoz ha aes da implij.",
-  "downloadCV": "Pellgargañ ma CV"
+  "title": "Diwar va fenn",
+  "photoCaption": "Pierre Gourves, prener",
+  "presentation": "Prener on ha muioc’h eget nav bloaz a skiant-prenet am eus war ar prenañ er greanterezh, dreist-holl en aerlestrerezh hag en elektronek. Labourat a ran war ar prenañ, an divizoù hag an darempredoù gant ar bourvezerien evit suraat ar pourvezioù.",
+  "digital": "Desket em eus ivez diorren arloadoù web. Implijout a ran ar gouiziegezh-se evit sevel ostilhoù dielfennañ hag emgefreekaat an danevelloù.",
+  "procurement": "Prenerezh",
+  "aerospace": "Aerlestrerezh",
+  "development": "Diorren web",
+  "siteTitle": "Diwar-benn peran.dev",
+  "siteDescription": "Al lec’hienn-mañ a ginnig va hentenn vicherel, va barregezhioù war ar prenañ ha va raktresoù niverel. Gallout a rit ivez pellgargañ va CV.",
+  "cvTitle": "Va CV",
+  "downloadCV": "Pellgargañ va CV",
+  "contactTitle": "Mont e darempred ganin",
+  "contactDescription": "Ur raktres, un digarez labour pe ur goulenn ho peus ? Kasit ur gemennadenn din.",
+  "contactButton": "Digeriñ ar furmskrid darempred"
 }
