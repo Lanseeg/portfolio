@@ -68,7 +68,7 @@ const articles = [
               },
               issuesTitle: "Problèmes supprimés après les actions",
               eliminatedIssues: ["Problèmes de date de péremption", "Problèmes de conformité à réception"],
-              sourceNote: "Données du mémoire, déjà modifiées pour la confidentialité. Valeurs et libellés à valider avant publication."
+              sourceNote: "Données d'une étude pratique modifiées volontairement à des fins de respect de la confidentialité."
             }
           },
           { type: "heading", text: "Le risque reste porté par l’acheteur local" },
@@ -137,7 +137,7 @@ const articles = [
               },
               issuesTitle: "Issues eliminated after the actions",
               eliminatedIssues: ["Expiry-date issues", "Incoming product-conformity issues"],
-              sourceNote: "Thesis data, already altered for confidentiality. Figures and wording are to be reviewed before publication."
+              sourceNote: "Thesis data, already altered for confidentiality."
             }
           },
           { type: "heading", text: "The local buyer remains accountable for the risk" },
