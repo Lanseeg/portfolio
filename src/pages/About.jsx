@@ -13,6 +13,8 @@ import {
 } from "@fortawesome/free-solid-svg-icons";
 import Modal from "../components/Modal";
 import ContactForm from "../components/ContactForm";
+import SkillsAccordion from "../components/SkillsAccordion";
+import Education from "../components/Education";
 import useModal from "../hooks/useModal";
 import "../styles/pages/_about.scss";
 
@@ -115,7 +117,8 @@ const About = () => {
         </div>
       </section>
 
-      <motion.section className="about__panel" {...onScroll} {...cardFeedback}>
+      <motion.section className="about__panel about__site-panel" {...onScroll} {...cardFeedback}>
+        <div className="about__site-background" aria-hidden="true" />
         <h2>
           <motion.span {...iconFeedback}><FontAwesomeIcon icon={faCode} aria-hidden="true" /></motion.span>
           {t("siteTitle")}
@@ -157,6 +160,11 @@ const About = () => {
         </h2>
         <p>{t("contactDescription")}</p>
       </motion.section>
+
+      <div className="about__extras">
+        <SkillsAccordion />
+        <Education />
+      </div>
 
       <Modal isOpen={isModalOpen} onClose={closeModal}>
         <ContactForm />

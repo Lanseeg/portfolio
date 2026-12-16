@@ -1,0 +1,19 @@
+{
+  "title": "Articles",
+  "description": "Notes, méthodes et retours d’expérience autour des achats et du numérique.",
+  "searchLabel": "Rechercher",
+  "searchPlaceholder": "Titre, résumé ou contenu",
+  "tagLabel": "Filtrer par thème",
+  "allTags": "Tous les thèmes",
+  "sortLabel": "Trier par date",
+  "newest": "Du plus récent au plus ancien",
+  "oldest": "Du plus ancien au plus récent",
+  "readArticle": "Lire l’article",
+  "backToList": "Retour aux articles",
+  "noResults": "Aucun article ne correspond à ces filtres.",
+  "comingSoon": "Les premiers articles arrivent bientôt.",
+  "featuredTitle": "Articles à la une",
+  "featuredDescription": "Une sélection d’articles sur les achats et les outils numériques.",
+  "allArticles": "Tous les articles",
+  "notFound": "Article introuvable."
+}

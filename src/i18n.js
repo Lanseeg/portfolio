@@ -31,6 +31,10 @@ import brEducation from './locales/br/education.json';
 import enAbout from './locales/en/about.json';
 import frAbout from './locales/fr/about.json';
 import brAbout from './locales/br/about.json';
+//ARTICLES
+import enArticles from "./locales/en/articles.json";
+import frArticles from "./locales/fr/articles.json";
+import brArticles from "./locales/br/articles.json";
 //CONTACT
 import enContact from './locales/en/contact.json';
 import frContact from './locales/fr/contact.json';
@@ -50,6 +54,7 @@ i18n
         projectCard: enProjectCard,
         education: enEducation,
         about: enAbout,
+        articles: enArticles,
         contact: enContact,
       },
       fr: {
@@ -60,6 +65,7 @@ i18n
         projectCard: frProjectCard,
         education: frEducation,
         about: frAbout,
+        articles: frArticles,
         contact: frContact,
       },
       br: {
@@ -70,11 +76,12 @@ i18n
         projectCard: brProjectCard,
         education: brEducation,
         about: brAbout,
+        articles: brArticles,
         contact: brContact,
       },
     },
     fallbackLng: 'en',
-    ns: ['nav', 'presentation', 'skills', 'projects', 'projectCard', 'education', 'about', 'contact'],
+    ns: ['nav', 'presentation', 'skills', 'projects', 'projectCard', 'education', 'about', 'articles', 'contact'],
     defaultNS: 'projects',
     interpolation: {
       escapeValue: false,

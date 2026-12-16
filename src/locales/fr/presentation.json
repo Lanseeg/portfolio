@@ -1,6 +1,27 @@
 {
   "title": "Pierre Gourves",
   "description": "Développeur Web full-stack",
-    "github": "Voir mon GitHub",
-  "contact": "Contactez-moi!"
+  "github": "Voir mon GitHub",
+  "contact": "Contactez-moi!",
+  "linkedin": "Mon LinkedIn",
+  "slides": [
+    {
+      "text": "La digitalisation au service des Achats",
+      "alt": "Outils numériques et achats"
+    },
+    {
+      "text": "Peran Purchasing : solutions Achats",
+      "alt": "Projet Peran Purchasing"
+    },
+    {
+      "text": "Achats et Apps : découvrez mes projets",
+      "alt": "Projet mêlant achats et applications"
+    }
+  ],
+  "pause": "Mettre le diaporama en pause",
+  "play": "Reprendre le diaporama",
+  "previous": "Image précédente",
+  "next": "Image suivante",
+  "goToSlide": "Afficher l’image {{number}}",
+  "carouselControls": "Commandes du diaporama"
 }

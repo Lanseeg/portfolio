@@ -4,7 +4,7 @@ import { faChevronDown } from "@fortawesome/free-solid-svg-icons";
 import { useState } from "react";
 import "../styles/components/_collapse.scss";
 
-const Collapse = ({ icon, title, subtitle, children }) => {
+const Collapse = ({ icon, title, subtitle, children, maxHeight = 300 }) => {
   const [isOpen, setIsOpen] = useState(false);
 
   const toggleCollapse = () => {
@@ -14,7 +14,7 @@ const Collapse = ({ icon, title, subtitle, children }) => {
   return (
     <div className="collapse">
       {/* Header with rotating icon */}
-      <div className="collapse__header" onClick={toggleCollapse}>
+      <div className="collapse__header" onClick={toggleCollapse} role="button" tabIndex={0} aria-expanded={isOpen} onKeyDown={(event) => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); toggleCollapse(); } }}>
         <span className="collapse__icon">
           <FontAwesomeIcon icon={icon} />
         </span>
@@ -30,7 +30,7 @@ const Collapse = ({ icon, title, subtitle, children }) => {
       <div
         className={`collapse__content ${isOpen ? "open" : ""}`}
         style={{
-          maxHeight: isOpen ? "300px" : "0",
+          maxHeight: isOpen ? maxHeight + 'px' : '0',
           overflow: "hidden",
           transition: "max-height 0.3s ease, opacity 0.3s ease",
           opacity: isOpen ? 1 : 0,
@@ -47,6 +47,7 @@ Collapse.propTypes = {
   title: PropTypes.string.isRequired,
   subtitle: PropTypes.string.isRequired,
   children: PropTypes.node.isRequired,
+  maxHeight: PropTypes.number,
 };
 
 export default Collapse;

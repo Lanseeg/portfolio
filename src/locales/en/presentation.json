@@ -2,5 +2,26 @@
   "title": "Pierre Gourves",
   "description": "Full-stack web developer",
   "github": "View GitHub",
-  "contact": "Contact"
+  "contact": "Contact",
+  "linkedin": "My LinkedIn",
+  "slides": [
+    {
+      "text": "Digital tools serving procurement",
+      "alt": "Digital tools and procurement"
+    },
+    {
+      "text": "Peran Purchasing: procurement solutions",
+      "alt": "Peran Purchasing project"
+    },
+    {
+      "text": "Purchasing & apps: explore my projects",
+      "alt": "A project combining procurement and apps"
+    }
+  ],
+  "pause": "Pause slideshow",
+  "play": "Resume slideshow",
+  "previous": "Previous image",
+  "next": "Next image",
+  "goToSlide": "Show image {{number}}",
+  "carouselControls": "Slideshow controls"
 }

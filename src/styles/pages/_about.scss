@@ -151,6 +151,64 @@
     }
   }
 
+  &__site-panel {
+    overflow: hidden;
+    isolation: isolate;
+
+    h2,
+    p {
+      position: relative;
+      z-index: 1;
+    }
+
+    &::before {
+      z-index: 1;
+    }
+  }
+
+  &__site-background {
+    position: absolute;
+    z-index: 0;
+    inset: -8px;
+    background-image:
+      linear-gradient(rgba(18, 18, 20, 0.78), rgba(18, 18, 20, 0.78)),
+      url("/images/peran-dev-pic-6.jpg");
+    background-position: center;
+    background-size: cover;
+    filter: blur(3px);
+    transition: filter 0.35s ease;
+  }
+
+  &__site-panel:hover &__site-background,
+  &__site-panel:active &__site-background,
+  &__site-panel:focus-within &__site-background {
+    filter: blur(0);
+  }
+
+  &__extras {
+    width: min(100%, 1050px);
+    margin-inline: auto;
+
+    > .education {
+      margin-top: 24px;
+    }
+
+    .about__skills-accordion .collapse {
+      border-color: #555;
+      background: #2e2e2e;
+      color: vars.$secondary-color;
+
+      > .collapse__header {
+        background: vars.$third-color;
+        color: vars.$secondary-color;
+      }
+
+      > .collapse__content {
+        padding: 0;
+      }
+    }
+  }
+
   &__contact {
     background: linear-gradient(rgba(25, 20, 25, 0.62), rgba(25, 20, 25, 0.62)),
       linear-gradient(110deg, #9e4f16, #cc8d28 35%, #ef0da4 75%, #be0878);
@@ -211,7 +269,8 @@
 
 @media (prefers-reduced-motion: reduce) {
   .about__button,
-  .about__contact {
+  .about__contact,
+  .about__site-background {
     transition: none;
   }
 }

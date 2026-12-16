@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import PropTypes from "prop-types";
 import { useTranslation } from "react-i18next";
 import { motion, useAnimation } from "framer-motion";
 import { useInView } from "react-intersection-observer";
@@ -6,7 +7,7 @@ import "../styles/components/_skills.scss";
 import SkillCard from "./SkillCard";
 import skills from "../content/skills.json";
 
-const Skills = () => {
+const Skills = ({ showHeading = true, showDescription = true }) => {
   const { t } = useTranslation("skills");
   const controls = useAnimation();
   const [ref, inView] = useInView({ threshold: 0.2 });
@@ -30,17 +31,19 @@ const Skills = () => {
   return (
     <section className="skills" ref={ref}>
       {/* h2 animation */}
-      <motion.h2
-        initial={{ opacity: 0, y: 50 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        transition={{ duration: 1, ease: "easeOut" }}
-        viewport={{ once: true }}
-      >
-        {t("title")}
-      </motion.h2>
+      {showHeading && (
+        <motion.h2
+          initial={{ opacity: 0, y: 50 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1, ease: "easeOut" }}
+          viewport={{ once: true }}
+        >
+          {t("title")}
+        </motion.h2>
+      )}
 
       {/* p animation */}
-      {t("description") && (
+      {showDescription && t("description") && (
         <motion.p
           className="skills__description"
           initial={{ opacity: 0, y: 50 }}
@@ -70,6 +73,11 @@ const Skills = () => {
       </motion.div>
     </section>
   );
+};
+
+Skills.propTypes = {
+  showHeading: PropTypes.bool,
+  showDescription: PropTypes.bool,
 };
 
 export default Skills;

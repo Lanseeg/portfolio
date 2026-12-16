@@ -64,6 +64,11 @@ const Nav = () => {
             </NavLink>
           </li>
           <li className="nav__item">
+            <NavLink to="/articles" className={({ isActive }) => (isActive ? "active" : "")}>
+              {t("articles")}
+            </NavLink>
+          </li>
+          <li className="nav__item">
             <a href="#contact" className="nav__link" onClick={() => { closeMenu(); openModal(); }}>
               {t("contact")}
             </a>
@@ -92,6 +97,11 @@ const Nav = () => {
           <li className="nav__item">
             <NavLink to="/about" className={({ isActive }) => (isActive ? "active" : "")} onClick={closeMenu}>
               {t("about")}
+            </NavLink>
+          </li>
+          <li className="nav__item">
+            <NavLink to="/articles" className={({ isActive }) => (isActive ? "active" : "")} onClick={closeMenu}>
+              {t("articles")}
             </NavLink>
           </li>
           <li className="nav__item">

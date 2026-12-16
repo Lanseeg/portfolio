@@ -1,0 +1,19 @@
+{
+  "title": "Articles",
+  "description": "Notes, methods and reflections on procurement and digital tools.",
+  "searchLabel": "Search",
+  "searchPlaceholder": "Title, summary or content",
+  "tagLabel": "Filter by topic",
+  "allTags": "All topics",
+  "sortLabel": "Sort by date",
+  "newest": "Newest first",
+  "oldest": "Oldest first",
+  "readArticle": "Read article",
+  "backToList": "Back to articles",
+  "noResults": "No articles match these filters.",
+  "comingSoon": "The first articles are coming soon.",
+  "featuredTitle": "Featured articles",
+  "featuredDescription": "A selection of articles on procurement and digital tools.",
+  "allArticles": "All articles",
+  "notFound": "Article not found."
+}

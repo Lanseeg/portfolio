@@ -21,6 +21,11 @@
       &:hover {
         background-color: #eee;
       }
+
+      &:focus-visible {
+        outline: 2px solid #be6526;
+        outline-offset: -2px;
+      }
     }
   
     &__icon {
@@ -63,7 +68,7 @@
   
       &.open {
         padding: 16px;
-        max-height: 300px;
+        max-height: 2400px;
         opacity: 1;
       }
     }

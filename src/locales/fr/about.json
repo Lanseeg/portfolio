@@ -1,6 +1,6 @@
 {
   "title": "À propos de moi",
-  "photoCaption": "Pierre Gourves, Solutions Achats",
+  "photoCaption": "Pierre Gourves, des solutions Achats",
   "presentation": "Formé aux achats, je possède plus de neuf ans d’expérience dans les achats industriels, notamment en aéronautique et en électronique. Je pilote le sourcing, les négociations et la relation fournisseurs pour sécuriser les approvisionnements et améliorer la performance.",
   "digital": "Ma formation en développement web me permet aussi de créer des outils d’analyse et d’automatiser le reporting. J’aime associer expertise achats et solutions numériques concrètes.",
   "procurement": "Achats",
@@ -14,5 +14,6 @@
   "downloadCV": "Télécharger mon CV",
   "contactTitle": "Me contacter",
   "contactDescription": "Un projet, une opportunité ou une question sur les achats et le numérique ? Envoyez-moi un message.",
-  "contactButton": "Ouvrir le formulaire de contact"
+  "contactButton": "Ouvrir le formulaire de contact",
+  "skillsPrompt": "Afficher les compétences"
 }

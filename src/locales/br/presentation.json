@@ -2,5 +2,26 @@
   "title": "Peran Gourves",
   "description": "Diorroer web stack leun",
   "github": "Gwelet GitHub",
-  "contact": "Mont e Darempred"
+  "contact": "Mont e Darempred",
+  "linkedin": "Ma LinkedIn",
+  "slides": [
+    {
+      "text": "An niverelaat e servij ar prenañ",
+      "alt": "Ostilhoù niverel ha prenerezh"
+    },
+    {
+      "text": "Peran Purchasing: diskoulmoù prenañ",
+      "alt": "Raktres Peran Purchasing"
+    },
+    {
+      "text": "Prenerezh hag arloadoù: dizoloit ma raktresoù",
+      "alt": "Ur raktres a gendeu prenerezh hag arloadoù"
+    }
+  ],
+  "pause": "Ehanañ an diaporama",
+  "play": "Adkregiñ gant an diaporama",
+  "previous": "Skeudenn gent",
+  "next": "Skeudenn da-heul",
+  "goToSlide": "Diskouez ar skeudenn {{number}}",
+  "carouselControls": "Kontrolloù an diaporama"
 }

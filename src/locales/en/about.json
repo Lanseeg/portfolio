@@ -14,5 +14,6 @@
   "downloadCV": "Download my CV",
   "contactTitle": "Get in touch",
   "contactDescription": "Have a project, an opportunity or a question about procurement and digital tools? Send me a message.",
-  "contactButton": "Open the contact form"
+  "contactButton": "Open the contact form",
+  "skillsPrompt": "Show skills"
 }
