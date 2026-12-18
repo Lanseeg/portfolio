@@ -4,6 +4,7 @@ import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import "../styles/components/_project-details.scss";
+import ProjectProgress from "./ProjectProgress";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faGlobe } from "@fortawesome/free-solid-svg-icons";
 import { faGithub } from "@fortawesome/free-brands-svg-icons";
@@ -59,6 +60,7 @@ const ProjectDetails = ({ project }) => {
           </span>
         ))}
       </div>
+      {typeof project.progress === "number" && <ProjectProgress value={project.progress} />}
       {/* Slider for images */}
       {project.images && project.images.length > 0 && (
         <div className="project-details__slider">
@@ -91,6 +93,7 @@ ProjectDetails.propTypes = {
     title: PropTypes.string.isRequired,
     tags: PropTypes.arrayOf(PropTypes.string).isRequired,
     description: PropTypes.string,
+    progress: PropTypes.number,
     images: PropTypes.arrayOf(PropTypes.string),
     link: PropTypes.string,
     demo: PropTypes.string,

@@ -1,7 +1,12 @@
 {
+  "progressLabel": "Estimated progress",
   "demoLink": "Try the demo",
   "sourceLink": "Source code on GitHub",
   "items": {
+    "peran-purchasing": {
+      "description": "Peran Purchasing is a workspace for analysing procurement data. The public demo includes spending, supplier, item and category dashboards, filters and CSV/XLSX import. The demo uses fictional data. The project is under development.",
+      "images": ["Demo dashboard showing annual spending and suppliers"]
+    },
     "corolla-launcher": {
       "description": "Corolla Launcher is a dashboard for the Ainavi Android head unit in a Toyota Corolla Hybrid. It uses CAN bus data exposed by the Ainavi service to display engine speed, estimated range and energy flow, depending on the vehicle and firmware. An optional floating button lets you return to the launcher from other apps, including Android Auto through ZLINK when overlays are allowed. The web demo simulates speed, outside temperature, driving modes and the low-fuel warning.",
       "images": [

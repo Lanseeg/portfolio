@@ -1,7 +1,12 @@
 {
+  "progressLabel": "Avancement estimé",
   "demoLink": "Essayer la démo",
   "sourceLink": "Code source sur GitHub",
   "items": {
+    "peran-purchasing": {
+      "description": "Peran Purchasing est un espace de travail pour analyser les achats. La démo publique propose des tableaux de bord de dépenses, de fournisseurs, d’articles et de familles, avec des filtres et un import CSV/XLSX. Les données de démonstration sont fictives. Le projet est en cours de développement.",
+      "images": ["Tableau de bord de démonstration avec dépenses annuelles et fournisseurs"]
+    },
     "corolla-launcher": {
       "description": "Corolla Launcher est un tableau de bord pour l’écran Android Ainavi d’une Toyota Corolla hybride. Il exploite les données du bus CAN accessibles via le service Ainavi pour afficher notamment le régime moteur, l’autonomie et les flux d’énergie, selon le véhicule et le firmware. Un bouton flottant facultatif permet de revenir au launcher depuis d’autres applications, par exemple Android Auto via ZLINK, si la superposition est autorisée. La démo web simule la vitesse, la température extérieure, les modes de conduite et l’alerte de carburant.",
       "images": [

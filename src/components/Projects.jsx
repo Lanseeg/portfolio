@@ -88,6 +88,7 @@ const Projects = () => {
         {filteredProjects.map((project) => (
           <div key={project.id}>
             <ProjectCard
+              progress={project.progress}
               title={project.title}
               image={project.images[0]}
               tags={project.tags}

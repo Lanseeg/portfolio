@@ -2,8 +2,9 @@ import PropTypes from "prop-types";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faExpand } from "@fortawesome/free-solid-svg-icons";
 import "../styles/components/_projectCard.scss";
+import ProjectProgress from "./ProjectProgress";
 
-const ProjectCard = ({ title, image, tags, onButtonClick }) => {
+const ProjectCard = ({ title, image, tags, progress, onButtonClick }) => {
   return (
     <div className="project-card" style={image ? { backgroundImage: `url(${image})` } : { backgroundColor: "#ccc" }}>
       <div className="project-card__content">
@@ -18,6 +19,7 @@ const ProjectCard = ({ title, image, tags, onButtonClick }) => {
             ))}
           </ul>
         )}
+        {typeof progress === "number" && <ProjectProgress value={progress} />}
         <button
           className="project-card__icon-button"
           onClick={onButtonClick}
@@ -33,6 +35,7 @@ const ProjectCard = ({ title, image, tags, onButtonClick }) => {
 ProjectCard.propTypes = {
   title: PropTypes.string.isRequired,
   image: PropTypes.string,
+  progress: PropTypes.number,
   tags: PropTypes.arrayOf(PropTypes.string),
   onButtonClick: PropTypes.func.isRequired,
 };
